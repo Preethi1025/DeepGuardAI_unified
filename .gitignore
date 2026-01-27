@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Models & Weights
+*.pth
+*.h5
+*.onnx
+
+# Datasets
+videos/
+dataset/
+evaluation_videos/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

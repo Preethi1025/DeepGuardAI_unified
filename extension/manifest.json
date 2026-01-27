@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "DeepGuard AI",
+  "version": "1.0",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*", "*://*.instagram.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
